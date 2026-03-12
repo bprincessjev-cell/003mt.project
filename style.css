@@ -21,7 +21,6 @@
 
 /* basic elements */
 body {
-    background-image: url("image/BLACK.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-color: rgb(96, 10, 10);
