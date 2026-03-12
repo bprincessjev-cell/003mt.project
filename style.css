@@ -21,9 +21,9 @@
 
 /* basic elements */
 body {
+    background-color: rgb(96, 10, 10);
     background-size: cover;
     background-repeat: no-repeat;
-    background-color: rgb(96, 10, 10);
 }
 
 p {
