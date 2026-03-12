@@ -21,11 +21,9 @@
 
 /* basic elements */
 body {
-    font: 11px/15px georgia, serif;
-    text-align: center;
-    color: #fff;
-    background: #390808 url(image/bg) 0 0 repeat-y;
-    margin: 0px;
+    background-image: url("BLACK.png");
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 p {
