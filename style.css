@@ -24,18 +24,21 @@ body {
     background-image: url("BLACK.png");
     background-size: cover;
     background-repeat: no-repeat;
+    background-color: rgb(96, 10, 10);
 }
 
 p {
     /*font: 11px/15px georgia, serif;*/
     text-align: justify;
     margin-top: 0;
+    color: white;
 }
 
 h3 {
     font: bold 14px georgia, serif;
     text-transform: lowercase;
     margin-bottom: 0;
+    color: white;
 }
 
 abbr {
@@ -95,6 +98,7 @@ header h2 {
     text-indent: 100%;
     white-space: nowrap;
     overflow: hidden;
+    color: white;
 }
 
 .summary {
