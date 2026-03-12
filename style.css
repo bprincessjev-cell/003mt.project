@@ -24,7 +24,7 @@ body {
     font: 11px/15px georgia, serif;
     text-align: center;
     color: #fff;
-    background: #390808 url(/image/bg) 0 0 repeat-y;
+    background: #390808 url(image/bg) 0 0 repeat-y;
     margin: 0px;
 }
 
@@ -66,7 +66,7 @@ a:hover {
 /* specific divs */
 
 .page-wrapper {
-    background: #3d4c56 url(/image/Untitled\ design.png) top left repeat-y;
+    background: #3d4c56 url(image/Untitled\ design.png) top left repeat-y;
     text-align: left;
     width: 750px;
     margin: 0px auto;
@@ -83,7 +83,7 @@ a:hover {
 
 /* using an image to replace text in an h1. This trick courtesy Douglas Bowman, http://www.stopdesign.com/articles/css/replace-text/ */
 header h1 {
-    background: transparent url(/image/BLACK.png) no-repeat top left;
+    background: transparent url(image/BLACK.png) no-repeat top left;
     width: 750px;
     height: 142px;
     margin: 0px;
@@ -114,7 +114,7 @@ html>body .summary {
 .summary p:first-child {
     font-size: 1px;
     color: rgb(248, 246, 246);
-    background: transparent url(/image/cat.png) no-repeat top left;
+    background: transparent url(image/cat.png) no-repeat top left;
     width: 449px;
     padding: 10px 0px 0px 5px;
     float: left;
@@ -130,7 +130,7 @@ html>body .summary {
 
 .summary p:last-child {
     color: #7593A7;
-    background: transparent url(/image/hand4.png) no-repeat 0 0;
+    background: transparent url(image/hand4.png) no-repeat 0 0;
     padding: 90px 45px 0px 45px;
     float: right;
     width: 214px;
