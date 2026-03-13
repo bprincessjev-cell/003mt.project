@@ -22,6 +22,7 @@
 /* basic elements */
 body {
     background-color: rgb(96, 10, 10);
+    background: url(image/thunder.gif);
     background-size: cover;
     background-repeat: no-repeat;
 }
@@ -83,7 +84,7 @@ a:hover {
 
 /* using an image to replace text in an h1. This trick courtesy Douglas Bowman, http://www.stopdesign.com/articles/css/replace-text/ */
 header h1 {
-    background: transparent url(image/BLACK.png) no-repeat top left;
+    background: transparent url(image/red.png) no-repeat top left;
     width: 750px;
     height: 142px;
     margin: 0px;
