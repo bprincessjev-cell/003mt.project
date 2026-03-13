@@ -98,7 +98,7 @@ header h2 {
     text-indent: 100%;
     white-space: nowrap;
     overflow: hidden;
-    color: white;
+    color: rgb(228, 207, 207);
 }
 
 .summary {
